@@ -1,7 +1,26 @@
 # Weather AI Agent
 
 A full-stack agentic application that lets you chat with an AI about weather worldwide.  
-Built with **MCP**, **LangChain**, **Open-Meteo** (free, no API key), and **React**.
+Built with **MCP**, **LangGraph**, **Open-Meteo** (free, no API key), and **React**.
+
+## Screenshots
+
+### Chat Interface — Live Conversation
+![Chat UI showing a multi-city weather conversation](screenshots/1_chat_ui.png)
+
+### Agent Reasoning — LangGraph Tool Calls in Action
+![Terminal output showing the agent reasoning and MCP tool calls](screenshots/2_agent_reasoning.png)
+
+### MCP Server — Tool Registration & Execution
+![MCP Server terminal showing tool registration and Open-Meteo API calls](screenshots/4_mcp_server.png)
+
+### API Response — Raw JSON from `/chat` Endpoint
+![Postman-style view of the POST /chat request and JSON response](screenshots/3_api_response.png)
+
+### 7-Day Forecast Conversation
+![Multi-turn forecast conversation showing UV index follow-up](screenshots/5_forecast_view.png)
+
+---
 
 ```
 ┌─────────────┐   HTTP/SSE   ┌──────────────────┐   Open-Meteo API
